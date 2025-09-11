@@ -12,6 +12,10 @@
 
 ## Basic Setup
 
+Modify the .env.sample and enter a secret key and your chosen jwt encoding algorithm, then run
+
+    mv .env.sample .env
+
 To test, run the following commands:
 
     cd task_1
